@@ -1,0 +1,51 @@
+# ===============================
+# Build output
+# ===============================
+/target/
+*.jar
+*.war
+*.ear
+
+# ===============================
+# Maven
+# ===============================
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# IDEs
+# ===============================
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+
+# VS Code
+.vscode/
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Spring Boot
+# ===============================
+application-local.yml
+application-local.properties
+
+# ===============================
+# Docker
+# ===============================
+*.env
